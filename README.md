@@ -82,7 +82,7 @@
 
 <div align="center">
 
-![Stats](https://ghstats.dev/api/card?username=Alejandrojuarez0105&theme=nord&hide_border=true&border_radius=0)
+![Stats](https://raw.githubusercontent.com/Alejandrojuarez0105/Alejandrojuarez0105/output/stats/stats.svg)
 
 </div>
 
